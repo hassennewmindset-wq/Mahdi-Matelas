@@ -1,0 +1,8 @@
+{
+  "name": "Talk First of Super Siesta",
+  "description": "Premium mattress e-commerce platform with bilingual support (FR/AR), simplified checkout, and Gemini-powered Tunisian voice assistant.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
